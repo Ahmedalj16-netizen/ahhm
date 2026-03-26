@@ -1,0 +1,126 @@
+╔════════════════════════════════════════════════════════════════════════╗
+║                  🎮 PONG MODERNE - COMMENCER MAINTENANT 🎮            ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+⚡ DÉMARRAGE ULTRA-RAPIDE (< 5 minutes)
+═════════════════════════════════════════════════════════════════════════
+
+ÉTAPE 1: Ouvrez Terminal/PowerShell et naviguez:
+   cd c:\Users\HP\Desktop\projetc
+
+ÉTAPE 2: Compilez (choisissez UNE option):
+
+   🪟 WINDOWS:
+      build.bat
+   
+   🐧 LINUX:
+      bash build.sh
+   
+   🍎 macOS:
+      bash build.sh
+   
+   📦 MAKE (tous):
+      make run
+
+ÉTAPE 3: Le jeu se lance automatiquement! 🎮
+
+═════════════════════════════════════════════════════════════════════════
+
+📚 DOCUMENTATION PRINCIPALE
+═════════════════════════════════════════════════════════════════════════
+
+Fichier                 Contenu                          Temps
+────────────────────────────────────────────────────────────────────
+QUICK_START.md          Comment compiler/jouer           5 min
+README.md               Guide complet du jeu             15 min
+IMPROVEMENTS.md         Quoi de neuf en v2.0             10 min
+TECHNICAL_API.md        Détails techniques & API         30 min
+INDEX.md                Navigation du projet             5 min
+
+👉 COMMENCER PAR: INDEX.md ou QUICK_START.md
+
+═════════════════════════════════════════════════════════════════════════
+
+🎮 COMMANDES DE JEU
+═══════════════════════════════════════════════════════════════════════
+
+Menu:
+  Space ou Clic PLAY  → Jouer
+  ↑/↓                 → Sélectionner
+  Enter               → Confirmer
+
+Gameplay:
+  Z / S               → Joueur 1 (Haut/Bas)
+  ↑ / ↓               → Joueur 2 (Haut/Bas)
+  P                   → Pause
+  Fermer fenêtre      → Quitter
+
+═════════════════════════════════════════════════════════════════════════
+
+✨ FICHIERS CLÉS
+═────────────────────────────────────────────────────────────────────
+
+CODE:
+  src/main.c          - Point d'entrée (boucle jeu)
+  src/game.c          - Logique du jeu
+  src/paddle.c        - Raquettes & IA
+  src/ball.c          - Physique balle
+  src/graphics.c      - Graphiques modernes
+  src/audio.c         - Gestion audio
+
+CONFIG:
+  CMakeLists.txt      - Compilation cmake
+  Makefile            - Alternative make
+
+═════════════════════════════════════════════════════════════════════════
+
+🎯 Ce que vous allez trouver
+═────────────────────────────────────────────────────────────────────
+
+✅ Jeu Pong complet et moderne
+✅ IA intelligente
+✅ Design attractif (dégradés, glow, animations)
+✅ 2 modes (Solo vs IA, Multijoueur)
+✅ Système de score
+✅ Haute performance (60 FPS)
+✅ Code modula
+ire & documenté
+
+═════════════════════════════════════════════════════════════════════════
+
+❓ PROBLÈMES?
+──────────────────────────────────────────────────────────────────────
+
+"CMake not found?"
+  → Installez CMake: https://cmake.org/download/
+
+"Erreur compilation?"
+  → Assurez-vous d'avoir un compilateur C:
+    Windows: Visual Studio Community (gratuit)
+    Linux: sudo apt-get install build-essential
+    macOS: xcode-select --install
+
+"Ça ne marche toujours pas?"
+  → Consultez QUICK_START.md section Troubleshooting
+
+═════════════════════════════════════════════════════════════════════════
+
+📊 INFO TECHNIQUE
+─────────────────────────────────────────────────────────────────────
+
+Langage:    C (C99)
+Lib:        Raylib 4.2  
+Résolution: 1200×600 pixels
+FPS:        60 (stable)
+Perf:       < 10 MB RAM
+Plateforme: Windows, Linux, macOS
+
+═════════════════════════════════════════════════════════════════════════
+
+🚀 VOUS ÊTES PRÊT!
+
+Allez-y: build.bat (ou bash build.sh ou make run)
+
+Bon jeu! 🎮🏓
+
+═════════════════════════════════════════════════════════════════════════

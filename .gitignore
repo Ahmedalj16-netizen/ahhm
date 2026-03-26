@@ -1,0 +1,36 @@
+# Build directories
+build/
+Build/
+cmake_build/
+out/
+
+# Compiled binaries
+*.exe
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+CTestTestfile.cmake
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Dependencies
+raylib/
+include/raylib.h
+
+# Temporary files
+*.tmp
+*.bak
